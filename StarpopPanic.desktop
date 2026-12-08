@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=STARPOP PANIC!
+Comment=Pixel art shmup
+Exec=sh -c 'cd "$(dirname "%k")" && ./starpop'
+Terminal=false
+Categories=Game;ArcadeGame;
