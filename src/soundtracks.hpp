@@ -1,7 +1,6 @@
 #pragma once
 #include "gemini.hpp"
 #include "opus.hpp"
-#include "sol.hpp"
 #include "sfx.hpp"
 #include <string_view>
 
@@ -11,7 +10,7 @@
 // instrumentation/tempos, and optionally provide their own SfxBank and MixProfile. Opt-in
 // hooks: Cue::phraseBars lands chapter changes on phrase ends; SfxLayers::keyShift tunes
 // effects to the playing cue's key.
-inline constexpr const Soundtrack *soundtracks[] = {&gemini::pack, &sol::pack, &opus::pack};
+inline constexpr const Soundtrack *soundtracks[] = {&gemini::pack, &opus::pack};
 inline const Soundtrack *activeSoundtrack = soundtracks[0];
 
 inline const Soundtrack &soundtrack() { return *activeSoundtrack; }

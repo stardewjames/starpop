@@ -9,7 +9,7 @@ A native arcade shoot-'em-up in C++17 and SDL2. Three pilots, three stages, four
 - **Four difficulties** — EASY, NORMAL, HARD, PANIC — adding bullet speed, density, tougher enemies, and reinforcement waves
 - **Arcade scoring** with chains, gems, coins, extends, and up to three continues
 - **Local records**: per-difficulty high score tables plus five replay slots
-- **Three soundtracks** (Gemini, Sol, Opus) generated at runtime, with a built-in music player and per-stage scene routing
+- **Two soundtracks** (Gemini, Opus) generated at runtime, with a built-in music player and per-stage scene routing
 - **Keyboard, gamepad, and touch** input; vertical (TATE) or horizontal display, toggled at any time
 
 ## Requirements
@@ -79,7 +79,6 @@ Enemy gimmicks are introduced with one-line tips the first time they appear.
 Three complete packs ship in the binary and are synthesized live — no audio assets are loaded:
 
 - **Gemini** (default)
-- **Sol**
 - **Opus**
 
 Pick one from **SETTINGS**; the title, stage, boss, results, and menu cues change with it. **MUSIC** opens a player for browsing every cue in the active pack.
@@ -90,7 +89,7 @@ Pick one from **SETTINGS**; the title, stage, boss, results, and menu cues chang
 --fullscreen        start fullscreen (F11 / Alt+Enter toggles)
 --vertical          vertical (TATE) screen
 --horizontal        horizontal screen
---soundtrack ID     play this soundtrack for the session (gemini, sol, opus)
+--soundtrack ID     play this soundtrack for the session (gemini, opus)
 --difficulty D      preselect EASY (default), NORMAL, HARD, or PANIC
 --music             open the soundtrack player without starting a run
 ```
